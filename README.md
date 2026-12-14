@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:111D2C,100:0D1117&height=170&section=header&text=VINAYAKRISHNAN%20C&fontSize=42&fontColor=E6EDF3&fontAlignY=42&desc=%E2%97%88%20AI%20%26%20MULTI-AGENT%20SYSTEMS%20%20%E2%97%88%20COMPUTER%20VISION%20%20%E2%97%88%20EDGE%20AI%20%26%20FULL-STACK&descSize=13&descColor=00D2FF&descAlignY=68&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="./banner.svg" width="100%" alt="Vinayakrishnan C" />
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -134,6 +136,8 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=VibrantVinay&bg_color=0D1117&color=00D2FF&line=10B981&point=E6EDF3&area=true&area_color=10B981&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:111D2C,100:0D1117&height=45&section=footer" width="100%" alt="Footer Bar" />
-</div>
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/VINAYAKRISHNAN_C_%E2%80%A2_AI_%26_MULTI--AGENT_SYSTEMS-0D1117?style=flat-square&labelColor=0D1117&color=00D2FF" alt="Footer" />
+</p>
