@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="./banner.svg" width="100%" alt="Vinayakrishnan C" />
-</div>
-
-<br/>
+![Vinayakrishnan C](./banner.svg)
 
 <div align="center">
   <a href="https://git.io/typing-svg">
