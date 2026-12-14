@@ -28,7 +28,7 @@
 | :--- | :--- |
 | **`::` FOCUS** | AI & Multi-Agent Systems Engineer • Computer Vision • Full-Stack & Edge AI Builder |
 | **`::` LOCATION & DEGREE** | Kerala, India • B.Tech (Honours) in Computer Science & Engineering (AI & Data Science) |
-| **`::` HONOURS** | S8 University Topper (8.63 CGPA) • SWAYAM–IIM Bangalore GenAI Gold Medalist (93.8%) |
+| **`::` HONOURS** | University Topper (Honours in CyberSecurity + 8.63 CGPA) • SWAYAM–IIM Bangalore GenAI Gold Medalist (93.8%) |
 | **`::` RECOGNITION** | 1st Prize Winner — SRISHTI 2026 (Computer Science & Engineering Category) |
 
 - **`▸` Autonomous & Agentic Systems:** Designing stateful multi-agent orchestration (`LangGraph`, `CrewAI`, `AutoGen`), tool-calling pipelines, and hybrid vector Retrieval-Augmented Generation (RAG).
